@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"
+        xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
+  <url>
+    <loc>https://macroeconomynews.co.kr/</loc>
+    <lastmod>2026-12-10</lastmod>
+    <changefreq>daily</changefreq>
+    <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-1.jpg</image:loc>
+      <image:title>연준 25bp 인상에 한미 금리차 1%p…한은, 1월 인상 저울질</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-2.jpg</image:loc>
+      <image:title>코스피 5,221→5,500 전망…‘산타랠리’와 AI 수익성 검증 사이</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-3.jpg</image:loc>
+      <image:title>원·달러 1,320원대…‘반도체 달러’가 막은 상승, 관건은 연말 네고</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-4.jpg</image:loc>
+      <image:title>물가 2.7%인데 근원은 2.9%…연말 장바구니 부담 다시 커진다</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-5.jpg</image:loc>
+      <image:title>3분기 민간소비 -0.2%…수출 호조 뒤에 가린 내수 한파</image:title>
+    </image:image>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-6.jpg</image:loc>
+      <image:title>성장률 4.1%로 올린 한은…‘반도체 착시’ 걱정도 커졌다</image:title>
+    </image:image>
+  </url>
+</urlset>
