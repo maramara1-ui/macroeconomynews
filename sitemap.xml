@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://macroeconomynews.co.kr/</loc>
-    <lastmod>2026-12-10</lastmod>
+    <lastmod>2026-12-11</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-8.jpg</image:loc>
+      <image:title>KDI ‘AI가 떠받친 경기’…소매판매 2.7%↓, 20대 고용 한파</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://macroeconomynews.co.kr/images/macro-7.jpg</image:loc>
       <image:title>장바구니 물가와 납세 질서…성실신고 기업이 원가 경쟁에서 밀리지 않으려면</image:title>
