@@ -3,9 +3,13 @@
         xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://macroeconomynews.co.kr/</loc>
-    <lastmod>2026-12-11</lastmod>
+    <lastmod>2026-12-12</lastmod>
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-9.jpg</image:loc>
+      <image:title>미 11월 CPI 3.7%…유가가 꺾은 물가, 연준 1월 인상 저울질</image:title>
+    </image:image>
     <image:image>
       <image:loc>https://macroeconomynews.co.kr/images/macro-8.jpg</image:loc>
       <image:title>KDI ‘AI가 떠받친 경기’…소매판매 2.7%↓, 20대 고용 한파</image:title>
