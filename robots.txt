@@ -8,3 +8,5 @@ User-agent: Daumoa
 Allow: /
 
 Sitemap: https://macroeconomynews.co.kr/sitemap.xml
+
+#DaumWebMasterTool:b59acf85525610f50b0f40b44e3884129b2280c223548452c78fa9da4347974f:uEwY9d4V/BGPkzpGIDivrQ==
