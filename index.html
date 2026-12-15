@@ -407,6 +407,20 @@
   else fill();
 })();
 </script>
+<style>/* ── 전체 기사 목록 (1면 하단) ─────────────────────── */
+  .allnews { padding: 26px 0 34px; margin-top: 26px; border-top: 1px solid var(--line); }
+  .allnews h2 { font-family: var(--head); font-size: 20px; margin: 0 0 4px; letter-spacing: -.02em; }
+  .allnews .an-sub { font-size: 12.5px; color: var(--muted); margin: 0 0 12px; }
+  .allnews h3 { font-size: 11.5px; letter-spacing: .12em; color: var(--accent);
+                font-weight: 800; margin: 18px 0 4px; text-transform: uppercase; }
+  .allnews ul { list-style: none; margin: 0; padding: 0; }
+  @media (min-width: 760px) { .allnews ul { columns: 2; column-gap: 32px; } }
+  .allnews li { border-bottom: 1px solid var(--line); padding: 8px 0; font-size: 14px;
+                line-height: 1.5; break-inside: avoid; }
+  .allnews li a { display: block; }
+  .allnews li a:hover { color: var(--accent); }
+  .allnews li .d { color: var(--muted); font-size: 11.5px; margin-left: 6px; white-space: nowrap; }
+</style>
 </head>
 <body class="">
 
@@ -458,8 +472,8 @@
     <div class="front3">
       <div class="colL">
         <div class="colhead">오늘의 칼럼</div>
-<a class="art it it--sm" href="#macro-7" data-open="macro-7"><img src="images/macro-7.jpg" alt="장바구니 물가와 납세 질서…성실신고 기업이 원가 경쟁에서 밀리지 않으려면"><div><span class="k2">물가</span><h4>장바구니 물가와 납세 질서…성실신고 기업이 원가 경쟁에서 밀리지 않으려면</h4><span class="by">박강학 기자 · 12.10 10:05</span></div></a>
-<a class="art it it--sm" href="#macro-3" data-open="macro-3"><img src="images/macro-3.jpg" alt="원·달러 1,320원대…‘반도체 달러’가 막은 상승, 관건은 연말 네고"><div><span class="k2">외환</span><h4>원·달러 1,320원대…‘반도체 달러’가 막은 상승, 관건은 연말 네고</h4><span class="by">박강학 기자 · 12.10 09:00</span></div></a>
+<a class="art it it--sm" href="articles/macro-7.html" data-open="macro-7"><img src="images/macro-7.jpg" alt="장바구니 물가와 납세 질서…성실신고 기업이 원가 경쟁에서 밀리지 않으려면"><div><span class="k2">물가</span><h4>장바구니 물가와 납세 질서…성실신고 기업이 원가 경쟁에서 밀리지 않으려면</h4><span class="by">박강학 기자 · 12.10 10:05</span></div></a>
+<a class="art it it--sm" href="articles/macro-3.html" data-open="macro-3"><img src="images/macro-3.jpg" alt="원·달러 1,320원대…‘반도체 달러’가 막은 상승, 관건은 연말 네고"><div><span class="k2">외환</span><h4>원·달러 1,320원대…‘반도체 달러’가 막은 상승, 관건은 연말 네고</h4><span class="by">박강학 기자 · 12.10 09:00</span></div></a>
         <div class="stats">
           <div class="row"><span>코스피(12.15 장중)</span><b>4,960 · -3.33%</b></div>
           <div class="row"><span>외국인 순매도</span><b>8거래일 · 오늘 1.35조</b></div>
@@ -478,16 +492,16 @@
       </div>
 
       <div class="colC">
-        <a class="art lead-art" href="#macro-13" data-open="macro-13"><div class="lead-k">1면 톱 · 금리·통화</div><h2>10년물 3.579%, 10개월 만에 최저…AI 투자 불안이 만든 채권 랠리</h2><p class="lead-deck">15일 국고채 금리가 위험회피 심리에 일제히 하락해 10년물이 연 3.579%로 지난 2월 말 이후 가장 낮은 수준을 기록했다. 장기물 낙폭이 커 3년·10년 금리차는 4.4bp로 좁혀졌고, 코스피는 장중 5,000선을 내주며 외국인 매도가 이어졌다.</p><div class="lead-by"><b>박강학 기자</b><span>입력 2026-12-15 13:55</span><span data-issue></span></div></a>
-        <a class="art lead-fig" href="#macro-13" data-open="macro-13"><img src="images/macro-13.jpg" alt="10년물 3.579%, 10개월 만에 최저…AI 투자 불안이 만든 채권 랠리"><div class="lead-cap">10년물 3.579%, 10개월 만에 최저…AI 투자 불안이 만든 채권 랠리 (사진 = 매크로경제신문 편집국)</div></a>
-<a class="art it it--sm" href="#macro-4" data-open="macro-4"><img src="images/macro-4.jpg" alt="물가 2.7%인데 근원은 2.9%…연말 장바구니 부담 다시 커진다"><div><span class="k2">물가</span><h4>물가 2.7%인데 근원은 2.9%…연말 장바구니 부담 다시 커진다</h4><span class="by">박강학 기자 · 12.10 08:40</span></div></a>
+        <a class="art lead-art" href="articles/macro-13.html" data-open="macro-13"><div class="lead-k">1면 톱 · 금리·통화</div><h2>10년물 3.579%, 10개월 만에 최저…AI 투자 불안이 만든 채권 랠리</h2><p class="lead-deck">15일 국고채 금리가 위험회피 심리에 일제히 하락해 10년물이 연 3.579%로 지난 2월 말 이후 가장 낮은 수준을 기록했다. 장기물 낙폭이 커 3년·10년 금리차는 4.4bp로 좁혀졌고, 코스피는 장중 5,000선을 내주며 외국인 매도가 이어졌다.</p><div class="lead-by"><b>박강학 기자</b><span>입력 2026-12-15 13:55</span><span data-issue></span></div></a>
+        <a class="art lead-fig" href="articles/macro-13.html" data-open="macro-13"><img src="images/macro-13.jpg" alt="10년물 3.579%, 10개월 만에 최저…AI 투자 불안이 만든 채권 랠리"><div class="lead-cap">10년물 3.579%, 10개월 만에 최저…AI 투자 불안이 만든 채권 랠리 (사진 = 매크로경제신문 편집국)</div></a>
+<a class="art it it--sm" href="articles/macro-4.html" data-open="macro-4"><img src="images/macro-4.jpg" alt="물가 2.7%인데 근원은 2.9%…연말 장바구니 부담 다시 커진다"><div><span class="k2">물가</span><h4>물가 2.7%인데 근원은 2.9%…연말 장바구니 부담 다시 커진다</h4><span class="by">박강학 기자 · 12.10 08:40</span></div></a>
       </div>
 
       <div class="colR">
         <div class="colhead">시장·정책</div>
-<a class="art it" href="#macro-9" data-open="macro-9"><img src="images/macro-9.jpg" alt="미 11월 CPI 3.7%…유가가 꺾은 물가, 연준 1월 인상 저울질"><span class="k2">물가</span><h4>미 11월 CPI 3.7%…유가가 꺾은 물가, 연준 1월 인상 저울질</h4><p>미국 11월 소비자물가가 전월 대비 0.1% 내리며 5개월 만에 하락했다. 휘발유 -8.6% 등 에너지가 이끌었다. 다만 전년 대비 3.7%, 근원 2.9%로 목표를 웃돌아 연준의 1월 인상 가능성은 남아 있다.</p><span class="by">박강학 기자 · 12.12 09:00</span></a><a class="art it" href="#macro-8" data-open="macro-8"><img src="images/macro-8.jpg" alt="KDI ‘AI가 떠받친 경기’…소매판매 2.7%↓, 20대 고용 한파"><span class="k2">가계·부채</span><h4>KDI ‘AI가 떠받친 경기’…소매판매 2.7%↓, 20대 고용 한파</h4><p>KDI가 12월 경제동향에서 AI 인프라 투자 중심의 경기 확장을 진단하면서도 소비 회복세는 약해졌다고 평가했다. 10월 소매판매는 2.7% 줄고 20대 고용률도 1.2%p 하락했다.</p><span class="by">박강학 기자 · 12.11 10:10</span></a><a class="art it" href="#macro-1" data-open="macro-1"><img src="images/macro-1.jpg" alt="연준 25bp 인상에 한미 금리차 1%p…한은, 1월 인상 저울질"><span class="k2">금리·통화</span><h4>연준 25bp 인상에 한미 금리차 1%p…한은, 1월 인상 저울질</h4><p>미 연준이 기준금리를 4.00~4.25%로 올리고 내년 두 차례 추가 인상을 시사했다. 한미 금리차가 다시 1%p로 벌어지면서 한국은행의 1월 결정이 분수령이 됐다.</p><span class="by">박강학 기자 · 12.10 09:45</span></a>
-<a class="art it" href="#macro-2" data-open="macro-2"><img src="images/macro-2.jpg" alt="코스피 5,221→5,500 전망…‘산타랠리’와 AI 수익성 검증 사이"><span class="k2">증시</span><h4>코스피 5,221→5,500 전망…‘산타랠리’와 AI 수익성 검증 사이</h4><p>우리금융경영연구소는 연말 코스피를 5,500으로 전망했다. 과매도 반등 기대와 AI·반도체 수익성 검증, 통화긴축 부담이 맞서는 변동성 장세가 이어질 것이라는 분석이다.</p><span class="by">박강학 기자 · 12.10 09:20</span></a>
-<a class="art it" href="#macro-5" data-open="macro-5"><img src="images/macro-5.jpg" alt="3분기 민간소비 -0.2%…수출 호조 뒤에 가린 내수 한파"><span class="k2">가계·부채</span><h4>3분기 민간소비 -0.2%…수출 호조 뒤에 가린 내수 한파</h4><p>3분기 민간소비가 전기 대비 0.2% 줄며 2022년 1분기 이후 가장 부진했다. 가계대출은 두 달 연속 2조7,000억원대 증가세를 이어가 금리 부담이 커지고 있다.</p><span class="by">박강학 기자 · 12.10 08:20</span></a>
+<a class="art it" href="articles/macro-9.html" data-open="macro-9"><img src="images/macro-9.jpg" alt="미 11월 CPI 3.7%…유가가 꺾은 물가, 연준 1월 인상 저울질"><span class="k2">물가</span><h4>미 11월 CPI 3.7%…유가가 꺾은 물가, 연준 1월 인상 저울질</h4><p>미국 11월 소비자물가가 전월 대비 0.1% 내리며 5개월 만에 하락했다. 휘발유 -8.6% 등 에너지가 이끌었다. 다만 전년 대비 3.7%, 근원 2.9%로 목표를 웃돌아 연준의 1월 인상 가능성은 남아 있다.</p><span class="by">박강학 기자 · 12.12 09:00</span></a><a class="art it" href="articles/macro-8.html" data-open="macro-8"><img src="images/macro-8.jpg" alt="KDI ‘AI가 떠받친 경기’…소매판매 2.7%↓, 20대 고용 한파"><span class="k2">가계·부채</span><h4>KDI ‘AI가 떠받친 경기’…소매판매 2.7%↓, 20대 고용 한파</h4><p>KDI가 12월 경제동향에서 AI 인프라 투자 중심의 경기 확장을 진단하면서도 소비 회복세는 약해졌다고 평가했다. 10월 소매판매는 2.7% 줄고 20대 고용률도 1.2%p 하락했다.</p><span class="by">박강학 기자 · 12.11 10:10</span></a><a class="art it" href="articles/macro-1.html" data-open="macro-1"><img src="images/macro-1.jpg" alt="연준 25bp 인상에 한미 금리차 1%p…한은, 1월 인상 저울질"><span class="k2">금리·통화</span><h4>연준 25bp 인상에 한미 금리차 1%p…한은, 1월 인상 저울질</h4><p>미 연준이 기준금리를 4.00~4.25%로 올리고 내년 두 차례 추가 인상을 시사했다. 한미 금리차가 다시 1%p로 벌어지면서 한국은행의 1월 결정이 분수령이 됐다.</p><span class="by">박강학 기자 · 12.10 09:45</span></a>
+<a class="art it" href="articles/macro-2.html" data-open="macro-2"><img src="images/macro-2.jpg" alt="코스피 5,221→5,500 전망…‘산타랠리’와 AI 수익성 검증 사이"><span class="k2">증시</span><h4>코스피 5,221→5,500 전망…‘산타랠리’와 AI 수익성 검증 사이</h4><p>우리금융경영연구소는 연말 코스피를 5,500으로 전망했다. 과매도 반등 기대와 AI·반도체 수익성 검증, 통화긴축 부담이 맞서는 변동성 장세가 이어질 것이라는 분석이다.</p><span class="by">박강학 기자 · 12.10 09:20</span></a>
+<a class="art it" href="articles/macro-5.html" data-open="macro-5"><img src="images/macro-5.jpg" alt="3분기 민간소비 -0.2%…수출 호조 뒤에 가린 내수 한파"><span class="k2">가계·부채</span><h4>3분기 민간소비 -0.2%…수출 호조 뒤에 가린 내수 한파</h4><p>3분기 민간소비가 전기 대비 0.2% 줄며 2022년 1분기 이후 가장 부진했다. 가계대출은 두 달 연속 2조7,000억원대 증가세를 이어가 금리 부담이 커지고 있다.</p><span class="by">박강학 기자 · 12.10 08:20</span></a>
         <div class="note-box">
           <span class="h">편집국 노트</span>
           수출 호조와 내수 한파가 같은 지면에 놓였다. 숫자의 방향만큼 그 뒤의 온도를 봐야 한다. 금리와 환율이 만드는 다음 분기, 가계의 계산식이 먼저 바뀐다.
@@ -519,6 +533,44 @@
   <button type="submit">제보 보내기</button>
   <div class="tip-msg"></div>
 </form>
+  </div>
+</section>
+
+<section class="allnews" id="all-articles">
+  <div class="wrap">
+    <h2>전체 기사 목록</h2>
+    <p class="an-sub">13건 · 기사 제목을 누르면 기사 원문 페이지로 이동합니다.</p>
+    <h3>금리·통화</h3>
+    <ul>
+      <li><a href="articles/macro-13.html">10년물 3.579%, 10개월 만에 최저…AI 투자 불안이 만든 채권 랠리<span class="d">12.15</span></a></li>
+      <li><a href="articles/macro-1.html">연준 25bp 인상에 한미 금리차 1%p…한은, 1월 인상 저울질<span class="d">12.10</span></a></li>
+      <li><a href="articles/macro-6.html">성장률 4.1%로 올린 한은…‘반도체 착시’ 걱정도 커졌다<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>거시·지표</h3>
+    <ul>
+      <li><a href="articles/macro-12.html">수출물량 45% 역대 최고…유가 급락에 수입물가 4.1%↓<span class="d">12.15</span></a></li>
+      <li><a href="articles/macro-10.html">한 주에 몰린 세 가지 시험…고용·물가 개편·국가부채<span class="d">12.13</span></a></li>
+    </ul>
+    <h3>증시</h3>
+    <ul>
+      <li><a href="articles/macro-11.html">코스피 5,064…외국인 6.3조 순매도, AI 자금줄이 흔든 5,000선<span class="d">12.14</span></a></li>
+      <li><a href="articles/macro-2.html">코스피 5,221→5,500 전망…‘산타랠리’와 AI 수익성 검증 사이<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>물가</h3>
+    <ul>
+      <li><a href="articles/macro-9.html">미 11월 CPI 3.7%…유가가 꺾은 물가, 연준 1월 인상 저울질<span class="d">12.12</span></a></li>
+      <li><a href="articles/macro-7.html">장바구니 물가와 납세 질서…성실신고 기업이 원가 경쟁에서 밀리지 않으려면<span class="d">12.10</span></a></li>
+      <li><a href="articles/macro-4.html">물가 2.7%인데 근원은 2.9%…연말 장바구니 부담 다시 커진다<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>가계·부채</h3>
+    <ul>
+      <li><a href="articles/macro-8.html">KDI ‘AI가 떠받친 경기’…소매판매 2.7%↓, 20대 고용 한파<span class="d">12.11</span></a></li>
+      <li><a href="articles/macro-5.html">3분기 민간소비 -0.2%…수출 호조 뒤에 가린 내수 한파<span class="d">12.10</span></a></li>
+    </ul>
+    <h3>외환</h3>
+    <ul>
+      <li><a href="articles/macro-3.html">원·달러 1,320원대…‘반도체 달러’가 막은 상승, 관건은 연말 네고<span class="d">12.10</span></a></li>
+    </ul>
   </div>
 </section>
 
@@ -637,7 +689,7 @@ function paintSection(cat) {
   document.getElementById("sec-count").textContent =
     list.length + (list.length === 1 ? " ARTICLE" : " ARTICLES");
   grid.innerHTML = list.map(a => (
-    '<a class="si art" href="#' + esc(a.id) + '" data-open="' + esc(a.id) + '">' +
+    '<a class="si art" href="articles/' + esc(a.id) + '.html" data-open="' + esc(a.id) + '">' +
       '<img src="' + esc(a.img) + '" alt="' + esc(a.title) + '">' +
       '<div><h3>' + esc(a.title) + '</h3><p>' + esc(a.summary) + '</p>' +
       '<span class="meta"><span class="by">' + esc(a.author) + '</span>' +
