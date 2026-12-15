@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-15.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-15.jpg</image:loc>
+      <image:title>코스피 2.36% 급락 5,010선 턱걸이…외국인 8거래일 10.5조 순매도</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-14.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
