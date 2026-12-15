@@ -7,6 +7,10 @@
     <changefreq>daily</changefreq>
     <priority>1.0</priority>
     <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-13.jpg</image:loc>
+      <image:title>10년물 3.579%, 10개월 만에 최저…AI 투자 불안이 만든 채권 랠리</image:title>
+    </image:image>
+    <image:image>
       <image:loc>https://macroeconomynews.co.kr/images/macro-9.jpg</image:loc>
       <image:title>미 11월 CPI 3.7%…유가가 꺾은 물가, 연준 1월 인상 저울질</image:title>
     </image:image>
