@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-16.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-16.jpg</image:loc>
+      <image:title>11월 취업자 9만4천 명 늘어 5개월 만에 최소…청년 고용은 49개월째 감소</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-15.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
