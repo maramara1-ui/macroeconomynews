@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-14.html</loc>
+    <lastmod>2026-12-15</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-14.jpg</image:loc>
+      <image:title>‘중통령’ 교체가 흔드는 중기 정책 채널…선거관리 논쟁은 변수</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-13.html</loc>
     <lastmod>2026-12-15</lastmod>
     <changefreq>monthly</changefreq>
