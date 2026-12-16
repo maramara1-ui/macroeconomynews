@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-19.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-19.jpg</image:loc>
+      <image:title>달러지수 106.62, 21개월 만 최고…연준 1월 추가 인상 가능성 82.7%</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-18.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
