@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-17.html</loc>
+    <lastmod>2026-12-16</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-17.jpg</image:loc>
+      <image:title>한은 “물가 2% 근접은 2028년”…긴축 재확인에 환율 1,350원대</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-16.html</loc>
     <lastmod>2026-12-16</lastmod>
     <changefreq>monthly</changefreq>
