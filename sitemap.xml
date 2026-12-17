@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-20.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-20.jpg</image:loc>
+      <image:title>국고채 3년물 3.5% 아래로…채권시장 &apos;과열&apos; 논쟁</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-19.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
