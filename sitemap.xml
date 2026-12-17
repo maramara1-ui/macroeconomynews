@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-22.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-22.jpg</image:loc>
+      <image:title>뉴욕 3대 지수 급등…미 10년물 4.99%·유가 4%↑에도 AI 랠리</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-21.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
