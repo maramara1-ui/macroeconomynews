@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-21.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-21.jpg</image:loc>
+      <image:title>코스피 2.26% 급등 5,153.66…기관 8,367억 매수, 환율 1,344.8원</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-20.html</loc>
     <lastmod>2026-12-17</lastmod>
     <changefreq>monthly</changefreq>
