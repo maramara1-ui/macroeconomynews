@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-23.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-23.jpg</image:loc>
+      <image:title>일반정부 부채 1,427조원…GDP 대비 53.3% 역대 최고</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-22.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
