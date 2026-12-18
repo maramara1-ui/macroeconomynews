@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-24.html</loc>
+    <lastmod>2026-12-18</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-24.jpg</image:loc>
+      <image:title>일본은행 기준금리 1.5%…31년 만에 최고, 코스피 5,150선·원/달러 1,338원</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-23.html</loc>
     <lastmod>2026-12-18</lastmod>
     <changefreq>monthly</changefreq>
