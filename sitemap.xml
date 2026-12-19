@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-27.html</loc>
+    <lastmod>2026-12-19</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-27.jpg</image:loc>
+      <image:title>가계대출 금리 5% 돌파…주담대 4.98% 14년 7개월 최고, 부실징후기업 308곳</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-26.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
