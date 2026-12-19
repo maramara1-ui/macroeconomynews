@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-28.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-28.jpg</image:loc>
+      <image:title>4년째 &apos;+5원&apos; 묶인 전기요금 연료비 조정단가…±10원 확대 논의</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-27.html</loc>
     <lastmod>2026-12-19</lastmod>
     <changefreq>monthly</changefreq>
