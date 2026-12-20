@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-29.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-29.jpg</image:loc>
+      <image:title>환율 10% 오르면 내수 업종 91%는 원가 부담 더 커…식료품 4년간 6.6%p</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-28.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
