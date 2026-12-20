@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-30.html</loc>
+    <lastmod>2026-12-20</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-30.jpg</image:loc>
+      <image:title>환율 1,343.50원 마감…이번 주 美 PCE가 &apos;연준 추가 인상&apos; 가른다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-29.html</loc>
     <lastmod>2026-12-20</lastmod>
     <changefreq>monthly</changefreq>
