@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-33.html</loc>
+    <lastmod>2026-12-21</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-33.jpg</image:loc>
+      <image:title>코스피 2.72% 급반등 5,290.34 마감…환율 1,332.4원 사흘째 하락</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-32.html</loc>
     <lastmod>2026-12-21</lastmod>
     <changefreq>monthly</changefreq>
