@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-36.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-36.jpg</image:loc>
+      <image:title>美 AI 반도체 수출통제 여파…코스피 5,173.41(-2.21%)·환율 1,339.3원</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-35.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
