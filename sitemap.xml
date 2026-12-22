@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-37.html</loc>
+    <lastmod>2026-12-23</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-37.jpg</image:loc>
+      <image:title>나스닥 1.08%·필반 4.57% 급락…美 10년물 5.01% 재돌파, 오늘 밤 美 11월 PCE</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-36.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
