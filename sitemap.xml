@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-35.html</loc>
+    <lastmod>2026-12-22</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-35.jpg</image:loc>
+      <image:title>정부 &quot;내년 3.9% 성장&quot;…경상성장률 23.8%→8.7%, 가계부채 80% 목표 재검토</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-34.html</loc>
     <lastmod>2026-12-22</lastmod>
     <changefreq>monthly</changefreq>
