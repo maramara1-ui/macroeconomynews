@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-40.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-40.jpg</image:loc>
+      <image:title>美 11월 PCE 3.8%·근원 3.4% ‘3년 최고’…뉴욕증시 반등, 1월 인상확률 85%</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-39.html</loc>
     <lastmod>2026-12-23</lastmod>
     <changefreq>monthly</changefreq>
