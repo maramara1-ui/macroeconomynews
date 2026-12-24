@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-41.html</loc>
+    <lastmod>2026-12-24</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-41.jpg</image:loc>
+      <image:title>소비심리 석 달째 후퇴…12월 CCSI 102.0 ‘8개월 최저’, 집값 기대 12p 급락</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-40.html</loc>
     <lastmod>2026-12-24</lastmod>
     <changefreq>monthly</changefreq>
