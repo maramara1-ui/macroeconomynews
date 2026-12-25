@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-45.html</loc>
+    <lastmod>2026-12-25</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-45.jpg</image:loc>
+      <image:title>월가 “미 연준 내년 2회 더 인상”…1월 인상에 10곳 모두 동의</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-44.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
