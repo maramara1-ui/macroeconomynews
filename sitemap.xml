@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-46.html</loc>
+    <lastmod>2026-12-26</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-46.jpg</image:loc>
+      <image:title>연말 마지막 3거래일…28일 양도세·배당 매수 겹치고 29일 배당락</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-45.html</loc>
     <lastmod>2026-12-25</lastmod>
     <changefreq>monthly</changefreq>
