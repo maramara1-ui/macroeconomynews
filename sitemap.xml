@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-50.html</loc>
+    <lastmod>2026-12-27</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-50.jpg</image:loc>
+      <image:title>기준금리 3차례 인상에 국고 3년 4% 돌파…&apos;출렁인&apos; 올해 채권시장</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-49.html</loc>
     <lastmod>2026-12-27</lastmod>
     <changefreq>monthly</changefreq>
