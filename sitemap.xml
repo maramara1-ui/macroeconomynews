@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-54.html</loc>
+    <lastmod>2026-12-28</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-54.jpg</image:loc>
+      <image:title>美 반도체 규제 우려에 코스피 2.05% 급락…5,139.09 마감, 환율 1,335.8원</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-53.html</loc>
     <lastmod>2026-12-28</lastmod>
     <changefreq>monthly</changefreq>
