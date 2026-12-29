@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-58.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-58.jpg</image:loc>
+      <image:title>뉴욕증시, 국채금리 5.1%·AI코드 유출에 하락…나스닥 0.61%↓</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-57.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
