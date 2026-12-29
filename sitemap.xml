@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-56.html</loc>
+    <lastmod>2026-12-29</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-56.jpg</image:loc>
+      <image:title>기업 체감경기 두 달째 악화…12월 CBSI 100.7, 2년 만에 최대 하락</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-55.html</loc>
     <lastmod>2026-12-29</lastmod>
     <changefreq>monthly</changefreq>
