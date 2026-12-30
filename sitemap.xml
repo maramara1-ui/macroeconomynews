@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-60.html</loc>
+    <lastmod>2026-12-30</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-60.jpg</image:loc>
+      <image:title>&apos;9천피&apos; 찍었던 코스피, 5,177.80으로 2026년 마감…연간 22.9%↑</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-59.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
