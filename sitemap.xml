@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-61.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-61.jpg</image:loc>
+      <image:title>뉴욕증시 3일 연속 하락…다우 5만선 붕괴, FOMC 의사록 &apos;추가 인상&apos; 시사</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-60.html</loc>
     <lastmod>2026-12-30</lastmod>
     <changefreq>monthly</changefreq>
