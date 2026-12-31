@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-64.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-64.jpg</image:loc>
+      <image:title>이재명 대통령 신년사…&apos;K-성장 대전환&apos;, 3대 민생 프로젝트에 50조 원</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-63.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
