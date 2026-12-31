@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-62.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-62.jpg</image:loc>
+      <image:title>12월 소비자물가 2.9% 반등…연간 2.7% 3년 만에 최고, 가공식품 4.0%</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-61.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
