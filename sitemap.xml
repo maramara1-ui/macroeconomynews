@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-63.html</loc>
+    <lastmod>2026-12-31</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-63.jpg</image:loc>
+      <image:title>1~11월 국세 453.9조원…전년보다 100조원↑, 법인세 51.8조 늘어</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-62.html</loc>
     <lastmod>2026-12-31</lastmod>
     <changefreq>monthly</changefreq>
