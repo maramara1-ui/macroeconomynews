@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-66.html</loc>
+    <lastmod>2027-01-01</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-66.jpg</image:loc>
+      <image:title>뉴욕증시 4일 연속 하락으로 2026년 마감…S&amp;P 연 6.14%, 미 10년물 5.21%</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-65.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
