@@ -48,6 +48,16 @@
     </image:image>
   </url>
   <url>
+    <loc>https://macroeconomynews.co.kr/articles/macro-67.html</loc>
+    <lastmod>2027-01-02</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+    <image:image>
+      <image:loc>https://macroeconomynews.co.kr/images/macro-67.jpg</image:loc>
+      <image:title>새해 첫 주 코스피 &apos;연초 반등&apos; 시험대…연준 추가 긴축·반도체가 가른다</image:title>
+    </image:image>
+  </url>
+  <url>
     <loc>https://macroeconomynews.co.kr/articles/macro-66.html</loc>
     <lastmod>2027-01-01</lastmod>
     <changefreq>monthly</changefreq>
